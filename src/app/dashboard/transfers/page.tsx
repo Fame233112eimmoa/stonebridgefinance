@@ -424,17 +424,6 @@ export default function TransfersPage() {
           </form>
         </Card>
 
-        <Card>
-          <h3 className="font-serif text-lg text-ink-900">Good to know</h3>
-          <ul className="mt-4 space-y-3 text-sm text-ink-800/60">
-            <li>Transfers between your own accounts post immediately.</li>
-            <li>External bank transfers move over ACH and typically take 1–3 business days to arrive.</li>
-            <li>Zelle payments move directly between banks, so they typically arrive within minutes.</li>
-            <li>PayPal, Cash App, and Venmo payments route through each provider&rsquo;s own network and may take longer to settle.</li>
-            <li>Schedule a future or recurring transfer and it'll show up under Scheduled Transfers below.</li>
-            <li>Daily transfer limits and automated fraud monitoring help keep your account secure.</li>
-          </ul>
-        </Card>
       </div>
 
       {scheduledTransfers.length > 0 && (

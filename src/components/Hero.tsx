@@ -145,7 +145,7 @@ function HeroPhoneMockup() {
 
           <div className="px-5 pb-6">
             <p className="mt-1 text-xs text-ink-800/50">Good morning,</p>
-            <p className="font-serif text-lg text-ink-900">Jordan</p>
+            <p className="font-serif text-lg text-ink-900">Comfort</p>
 
             <div className="mt-4 rounded-2xl bg-gradient-to-br from-ink-900 to-brand-900 p-4 text-white">
               <span className="text-[0.6rem] tracking-[0.2em] text-white/50 uppercase">
