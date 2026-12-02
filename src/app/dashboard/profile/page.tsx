@@ -7,13 +7,13 @@ import { formatDate } from "@/lib/format";
 
 const SESSIONS = [
   { id: "s1", device: "Chrome on macOS", location: "Rivermont, ST", current: true, lastActive: "Active now" },
-  { id: "s2", device: "Stonebridge iOS App", location: "Rivermont, ST", current: false, lastActive: "2 days ago" },
+  { id: "s2", device: "Wellington Capital iOS App", location: "Rivermont, ST", current: false, lastActive: "2 days ago" },
   { id: "s3", device: "Safari on iPad", location: "Rivermont, ST", current: false, lastActive: "1 week ago" },
 ];
 
 const LOGIN_ACTIVITY = [
   { id: "l1", date: "2026-08-06", device: "Chrome on macOS", status: "Success" },
-  { id: "l2", date: "2026-08-03", device: "Stonebridge iOS App", status: "Success" },
+  { id: "l2", date: "2026-08-03", device: "Wellington Capital iOS App", status: "Success" },
   { id: "l3", date: "2026-07-29", device: "Unknown device — Chrome on Windows", status: "Blocked" },
   { id: "l4", date: "2026-07-22", device: "Safari on iPad", status: "Success" },
 ];

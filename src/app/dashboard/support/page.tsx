@@ -46,7 +46,7 @@ export default function SupportPage() {
 
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-3">
         <ContactTile title="Call us" detail="1-800-555-0199" note="Mon–Fri, 8am–8pm ET" />
-        <ContactTile title="Email us" detail="support@stonebridge.example" note="Replies within 1 business day" />
+        <ContactTile title="Email us" detail="support@wellingtoncapital.com" note="Replies within 1 business day" />
         <ContactTile title="Visit a branch" detail="Find a location" note="200+ branches nationwide" />
       </div>
 

@@ -13,7 +13,7 @@ const QUOTES = [
   },
   {
     quote:
-      "My old bank charged $12 a month just to have an account, plus $35 every time I dipped under $100. I switched to Stonebridge and haven't paid a fee since.",
+      "My old bank charged $12 a month just to have an account, plus $35 every time I dipped under $100. I switched to Wellington Capital and haven't paid a fee since.",
     name: "James Okafor",
     role: "Checking customer — switched from a national bank",
   },

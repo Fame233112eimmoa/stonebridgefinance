@@ -57,7 +57,7 @@ export default function CardsPage() {
             >
               <div className="flex items-start justify-between">
                 <span className="text-xs tracking-[0.2em] uppercase text-white/60">
-                  Stonebridge Finance
+                  WELLINGTON CAPITAL
                 </span>
                 <span className="font-serif text-lg italic">{card.network}</span>
               </div>

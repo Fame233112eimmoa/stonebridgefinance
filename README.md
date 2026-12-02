@@ -1,4 +1,4 @@
-# Stonebridge Finance
+# WELLINGTON CAPITAL
 
 A fictional online banking site built with Next.js, TypeScript, Tailwind CSS,
 and Framer Motion, for a school project. Public marketing site + a full mock

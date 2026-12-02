@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "savings account",
     "Zelle transfer",
     "mobile banking",
-    "Stonebridge Finance",
+    "Wellington Capital",
   ],
   authors: [{ name: SITE_NAME }],
   alternates: {

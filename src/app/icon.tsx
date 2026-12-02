@@ -18,13 +18,8 @@ export default function Icon() {
         }}
       >
         <svg width="352" height="352" viewBox="0 0 36 36" fill="none">
-          <path
-            d="M18 8.5V25M18 8.5L10.5 25M18 8.5L25.5 25M6.5 25H29.5M9 25V27.5M27 25V27.5"
-            stroke="white"
-            strokeWidth="2.2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
+          <rect x="7" y="7" width="22" height="22" rx="2" stroke="white" strokeOpacity=".72" strokeWidth="1" />
+          <path d="M10 12.5L13.5 24L18 15.5L22.5 24L26 12.5" stroke="white" strokeWidth="1.8" strokeLinecap="square" strokeLinejoin="miter" />
         </svg>
       </div>
     ),

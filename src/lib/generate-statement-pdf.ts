@@ -57,7 +57,7 @@ export function generateStatementPdf({
   doc.setFont("times", "bold");
   doc.setFontSize(15);
   doc.setTextColor(...INK_900);
-  doc.text("Stonebridge Finance", marginX + 14, cursorY - 1.5);
+  doc.text("WELLINGTON CAPITAL", marginX + 14, cursorY - 1.5);
   doc.setFont("helvetica", "normal");
   doc.setFontSize(7.5);
   doc.setTextColor(...BRAND_600);
@@ -179,7 +179,7 @@ export function generateStatementPdf({
     doc.setFont("helvetica", "normal");
     doc.setFontSize(7.5);
     doc.setTextColor(...INK_600);
-    doc.text("Stonebridge Finance", marginX, 278);
+    doc.text("WELLINGTON CAPITAL", marginX, 278);
     doc.text(`Page ${i} of ${pageCount}`, 216 - marginX, 278, { align: "right" });
   }
 

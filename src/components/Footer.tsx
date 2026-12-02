@@ -50,7 +50,7 @@ export default function Footer() {
         </div>
 
         <div className="flex flex-col gap-4 border-t border-white/10 py-8 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Stonebridge Finance. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} WELLINGTON CAPITAL. All rights reserved.</p>
           <div className="flex gap-5">
             <a href="#" className="hover:text-brand-300">
               Terms

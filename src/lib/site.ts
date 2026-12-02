@@ -13,7 +13,7 @@ function resolveSiteUrl(): string {
 }
 
 export const SITE_URL = resolveSiteUrl();
-export const SITE_NAME = "Stonebridge Finance";
-export const SITE_TITLE = "Stonebridge Finance — Online Banking";
+export const SITE_NAME = "WELLINGTON CAPITAL";
+export const SITE_TITLE = "WELLINGTON CAPITAL — Online Banking";
 export const SITE_DESCRIPTION =
   "Open a checking or savings account in minutes, send money instantly with Zelle, and manage your money from one app with no hidden fees.";

@@ -4,7 +4,7 @@ import { SITE_NAME } from "@/lib/site";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: SITE_NAME,
-    short_name: "Stonebridge",
+    short_name: "Wellington",
     description: "Online banking — checking, savings, cards, and loans in one app.",
     start_url: "/",
     display: "standalone",

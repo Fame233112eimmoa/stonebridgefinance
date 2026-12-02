@@ -29,8 +29,8 @@ type AuthContextValue = {
 
 const AuthContext = createContext<AuthContextValue | null>(null);
 
-const STORAGE_KEY = "stonebridge-demo-session";
-const OTP_PENDING_KEY = "stonebridge-demo-otp-pending";
+const STORAGE_KEY = "wellington-capital-demo-session";
+const OTP_PENDING_KEY = "wellington-capital-demo-otp-pending";
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [status, setStatus] = useState<AuthStatus>("signed-out");
