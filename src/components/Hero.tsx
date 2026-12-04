@@ -145,13 +145,13 @@ function HeroPhoneMockup() {
 
           <div className="px-5 pb-6">
             <p className="mt-1 text-xs text-ink-800/50">Good morning,</p>
-            <p className="font-serif text-lg text-ink-900">Comfort</p>
+            <p className="font-serif text-lg text-ink-900">Maria</p>
 
             <div className="mt-4 rounded-2xl bg-gradient-to-br from-ink-900 to-brand-900 p-4 text-white">
               <span className="text-[0.6rem] tracking-[0.2em] text-white/50 uppercase">
                 Everyday Checking
               </span>
-              <div className="mt-1.5 font-serif text-2xl">$4,218.56</div>
+              <div className="mt-1.5 font-serif text-2xl">$1,241,812.00</div>
               <div className="mt-3 flex items-end gap-1 h-10">
                 {[30, 45, 38, 58, 50, 66, 54, 72].map((h, i) => (
                   <motion.div
